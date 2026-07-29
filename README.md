@@ -23,6 +23,19 @@ Welcome to my Data Structures and Algorithms (DSA) preparation repository! This 
 
 ---
 
+## 🚨 Missed Days Tracker & Alert
+
+This section tracks the days missed during the 62 Days Hell Period challenge.
+
+> [!IMPORTANT]
+> **Missed Days:** You have missed **1 day** of coding during this sprint. Every missed day is a setback to your consistency and momentum.
+
+> [!CAUTION]
+> **ALERT SITUATION:**
+> There is **now no scope to miss**! You must practice and push solutions daily to successfully finish the remaining 39 days of this challenge. No more gaps or excuses! 🛑
+
+---
+
 ## 📂 Topic-wise Progress
 
 Below is the distribution of solved problems across various DSA topics:
